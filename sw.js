@@ -32,7 +32,13 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      // Only this app's old caches: the valve reference app (valves/) shares
+      // the origin and keeps its own cache.
+      Promise.all(
+        keys
+          .filter((k) => k.startsWith('lvef-calculator-') && k !== CACHE_NAME)
+          .map((k) => caches.delete(k))
+      )
     )
   );
   self.clients.claim();
