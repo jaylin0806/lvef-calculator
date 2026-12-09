@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>心臟超音波瓣膜查閱</title>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f766e">
+
+<!-- iOS home-screen support -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="瓣膜查閱">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button type="button" class="back-btn" id="back-btn" aria-label="回首頁" hidden>‹ 首頁</button>
+  <a class="topbar-title" href="#/" id="topbar-title">心臟超音波瓣膜查閱</a>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="目錄"></nav>
+  <main class="view" id="view" tabindex="-1"></main>
+</div>
+
+<footer class="app-footer">
+  <p>內容整理自 ASE、ESC/EACTS、ACC/AHA 指引，僅供臨床參考；判讀請以原始指引與完整臨床評估為準。</p>
+  <p class="app-credit">製作 by 聖傑</p>
+  <p class="app-version">版本 v1</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
